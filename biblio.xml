@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE biblio SYSTEM "biblio.dtd">
+<biblio>
+    <etudiant code="15" nom="Tazi" prenom="Yassine" age="20">
+        <livre id="1" titre="XML" datePret="2023-11-22" rendu="oui"/>
+        <livre id="2" titre="Java" datePret="2024-12-17" rendu="oui"/>
+        <livre id="3" titre="Python" datePret="2025-06-10" rendu="non"/>
+    </etudiant>
+    <etudiant code="17" nom="Alaoui" prenom="Badr" age="23">
+        <livre id="5" titre="Linux" datePret="2022-11-22" rendu="non"/>
+        <livre id="6" titre="IA" datePret="2020-09-18" rendu="non"/>
+        <livre id="8" titre="Oracle" datePret="2024-07-03" rendu="oui"/>
+    </etudiant>
+</biblio>
